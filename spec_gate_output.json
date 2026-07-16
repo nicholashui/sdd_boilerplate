@@ -1,0 +1,1059 @@
+{
+  "passed": true,
+  "mode": "working",
+  "errors": [],
+  "warnings": [],
+  "changedFiles": [
+    ".claude/agents/kfc/spec-design.md",
+    ".claude/agents/kfc/spec-impl.md",
+    ".claude/agents/kfc/spec-judge.md",
+    ".claude/agents/kfc/spec-requirements.md",
+    ".claude/agents/kfc/spec-system-prompt-loader.md",
+    ".claude/agents/kfc/spec-tasks.md",
+    ".claude/agents/kfc/spec-test.md",
+    ".claude/settings.json",
+    ".claude/settings/kfc-settings.json",
+    ".claude/system-prompts/spec-workflow-starter.md",
+    ".codex/README.md",
+    ".cursor/rules/project-starter.mdc",
+    ".editorconfig",
+    ".gemini/settings.json",
+    ".gitattributes",
+    ".githooks/pre-commit",
+    ".github/copilot-instructions.md",
+    ".github/pull_request_template.md",
+    ".github/workflows/sdd.yml",
+    ".gitignore",
+    ".gitlab-ci.yml",
+    ".opencode/README.md",
+    ".unispec/config.json",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "GEMINI.md",
+    "LICENSE",
+    "README.md",
+    "docs/agents.md",
+    "docs/architecture.md",
+    "docs/changelog.md",
+    "docs/framework/migration.md",
+    "docs/installation.md",
+    "docs/sdd.md",
+    "docs/security.md",
+    "docs/source-audit.md",
+    "docs/sync.md",
+    "docs/troubleshooting.md",
+    "docs/usage.md",
+    "examples/cross-agent-sync-workflow/README.md",
+    "examples/sdd-feature-workflow/README.md",
+    "examples/self-review-workflow/README.md",
+    "examples/skill-suggestion-workflow/README.md",
+    "external/.gitignore",
+    "hooks/manifest.json",
+    "hooks/scripts/pre-commit.mjs",
+    "init_task.md",
+    "mcp-configs/manifest.json",
+    "mcp-configs/minimal.json",
+    "mcp-configs/optional/README.md",
+    "memory/README.md",
+    "memory/handoff.md",
+    "memory/project.md",
+    "package.json",
+    "project_starter.md",
+    "reviews/README.md",
+    "reviews/enforce-sdd-boilerplate.md",
+    "rules/00-constitution.md",
+    "rules/10-karpathy.md",
+    "rules/20-sdd.md",
+    "rules/30-security.md",
+    "rules/40-testing.md",
+    "rules/50-token-efficiency.md",
+    "rules/60-human-approval.md",
+    "rules/manifest.json",
+    "scripts/adapters/claude.mjs",
+    "scripts/adapters/codex.mjs",
+    "scripts/adapters/copilot.mjs",
+    "scripts/adapters/cursor.mjs",
+    "scripts/adapters/gemini.mjs",
+    "scripts/adapters/grok-build.mjs",
+    "scripts/adapters/opencode.mjs",
+    "scripts/create-project.mjs",
+    "scripts/doctor.mjs",
+    "scripts/framework-migrate.mjs",
+    "scripts/install-hooks.mjs",
+    "scripts/lib/adapter.mjs",
+    "scripts/lib/fs-safe.mjs",
+    "scripts/lib/git.mjs",
+    "scripts/lib/manifest.mjs",
+    "scripts/lib/path-pattern.mjs",
+    "scripts/lib/report.mjs",
+    "scripts/lib/spec-core.mjs",
+    "scripts/lib/spec-gate-core.mjs",
+    "scripts/lib/spec-snapshot.mjs",
+    "scripts/lib/spec-validator.mjs",
+    "scripts/project-starter.mjs",
+    "scripts/review.mjs",
+    "scripts/security.mjs",
+    "scripts/source-audit.mjs",
+    "scripts/source-download.mjs",
+    "scripts/spec-approve.mjs",
+    "scripts/spec-evidence.mjs",
+    "scripts/spec-gate.mjs",
+    "scripts/spec-new.mjs",
+    "scripts/spec-transition.mjs",
+    "scripts/spec-validate.mjs",
+    "scripts/sync.mjs",
+    "sdd_framework.md",
+    "skills/implementation/SKILL.md",
+    "skills/lifecycle/SKILL.md",
+    "skills/manifest.json",
+    "skills/memory/SKILL.md",
+    "skills/planning/SKILL.md",
+    "skills/review/SKILL.md",
+    "skills/security/SKILL.md",
+    "skills/testing/SKILL.md",
+    "sources/README.md",
+    "sources/docs-manifest.json",
+    "sources/manifest.json",
+    "sources/source-lock.json",
+    "spec_gate_output.json",
+    "specs/changes/enforce-sdd-boilerplate/decisions.jsonl",
+    "specs/changes/enforce-sdd-boilerplate/design.md",
+    "specs/changes/enforce-sdd-boilerplate/evidence.jsonl",
+    "specs/changes/enforce-sdd-boilerplate/manifest.json",
+    "specs/changes/enforce-sdd-boilerplate/requirements.md",
+    "specs/changes/enforce-sdd-boilerplate/tasks.md",
+    "specs/changes/enforce-sdd-boilerplate/traceability.json",
+    "specs/framework/migration-lock.json",
+    "specs/framework/unispec-v3.md",
+    "specs/schemas/change-manifest.schema.json",
+    "specs/schemas/ledger-event.schema.json",
+    "specs/schemas/traceability.schema.json",
+    "specs/templates/change-manifest.template.json",
+    "specs/templates/design.template.md",
+    "specs/templates/manifest.json",
+    "specs/templates/requirements.template.md",
+    "specs/templates/tasks.template.md",
+    "specs/templates/traceability.template.json",
+    "status.md",
+    "suggestions/audit-log.md",
+    "task.md",
+    "tests/adapters.test.mjs",
+    "tests/create-project.test.mjs",
+    "tests/framework.test.mjs",
+    "tests/helpers.mjs",
+    "tests/hooks.test.mjs",
+    "tests/manifest.test.mjs",
+    "tests/precommit-integration.test.mjs",
+    "tests/source-audit.test.mjs",
+    "tests/source-download.test.mjs",
+    "tests/spec-gate.test.mjs",
+    "tests/spec-validation.test.mjs",
+    "tests/sync.test.mjs"
+  ],
+  "governedFiles": [
+    ".claude/settings.json",
+    ".codex/README.md",
+    ".cursor/rules/project-starter.mdc",
+    ".editorconfig",
+    ".gemini/settings.json",
+    ".gitattributes",
+    ".githooks/pre-commit",
+    ".github/copilot-instructions.md",
+    ".github/pull_request_template.md",
+    ".github/workflows/sdd.yml",
+    ".gitignore",
+    ".gitlab-ci.yml",
+    ".opencode/README.md",
+    ".unispec/config.json",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "GEMINI.md",
+    "LICENSE",
+    "README.md",
+    "docs/agents.md",
+    "docs/architecture.md",
+    "docs/changelog.md",
+    "docs/framework/migration.md",
+    "docs/installation.md",
+    "docs/sdd.md",
+    "docs/security.md",
+    "docs/source-audit.md",
+    "docs/sync.md",
+    "docs/troubleshooting.md",
+    "docs/usage.md",
+    "examples/cross-agent-sync-workflow/README.md",
+    "examples/sdd-feature-workflow/README.md",
+    "examples/self-review-workflow/README.md",
+    "examples/skill-suggestion-workflow/README.md",
+    "external/.gitignore",
+    "hooks/manifest.json",
+    "hooks/scripts/pre-commit.mjs",
+    "init_task.md",
+    "mcp-configs/manifest.json",
+    "mcp-configs/minimal.json",
+    "mcp-configs/optional/README.md",
+    "memory/README.md",
+    "memory/handoff.md",
+    "memory/project.md",
+    "package.json",
+    "project_starter.md",
+    "reviews/README.md",
+    "reviews/enforce-sdd-boilerplate.md",
+    "rules/00-constitution.md",
+    "rules/10-karpathy.md",
+    "rules/20-sdd.md",
+    "rules/30-security.md",
+    "rules/40-testing.md",
+    "rules/50-token-efficiency.md",
+    "rules/60-human-approval.md",
+    "rules/manifest.json",
+    "scripts/adapters/claude.mjs",
+    "scripts/adapters/codex.mjs",
+    "scripts/adapters/copilot.mjs",
+    "scripts/adapters/cursor.mjs",
+    "scripts/adapters/gemini.mjs",
+    "scripts/adapters/grok-build.mjs",
+    "scripts/adapters/opencode.mjs",
+    "scripts/create-project.mjs",
+    "scripts/doctor.mjs",
+    "scripts/framework-migrate.mjs",
+    "scripts/install-hooks.mjs",
+    "scripts/lib/adapter.mjs",
+    "scripts/lib/fs-safe.mjs",
+    "scripts/lib/git.mjs",
+    "scripts/lib/manifest.mjs",
+    "scripts/lib/path-pattern.mjs",
+    "scripts/lib/report.mjs",
+    "scripts/lib/spec-core.mjs",
+    "scripts/lib/spec-gate-core.mjs",
+    "scripts/lib/spec-snapshot.mjs",
+    "scripts/lib/spec-validator.mjs",
+    "scripts/project-starter.mjs",
+    "scripts/review.mjs",
+    "scripts/security.mjs",
+    "scripts/source-audit.mjs",
+    "scripts/source-download.mjs",
+    "scripts/spec-approve.mjs",
+    "scripts/spec-evidence.mjs",
+    "scripts/spec-gate.mjs",
+    "scripts/spec-new.mjs",
+    "scripts/spec-transition.mjs",
+    "scripts/spec-validate.mjs",
+    "scripts/sync.mjs",
+    "sdd_framework.md",
+    "skills/implementation/SKILL.md",
+    "skills/lifecycle/SKILL.md",
+    "skills/manifest.json",
+    "skills/memory/SKILL.md",
+    "skills/planning/SKILL.md",
+    "skills/review/SKILL.md",
+    "skills/security/SKILL.md",
+    "skills/testing/SKILL.md",
+    "sources/README.md",
+    "sources/docs-manifest.json",
+    "sources/manifest.json",
+    "sources/source-lock.json",
+    "specs/framework/migration-lock.json",
+    "specs/framework/unispec-v3.md",
+    "specs/schemas/change-manifest.schema.json",
+    "specs/schemas/ledger-event.schema.json",
+    "specs/schemas/traceability.schema.json",
+    "specs/templates/change-manifest.template.json",
+    "specs/templates/design.template.md",
+    "specs/templates/manifest.json",
+    "specs/templates/requirements.template.md",
+    "specs/templates/tasks.template.md",
+    "specs/templates/traceability.template.json",
+    "status.md",
+    "suggestions/audit-log.md",
+    "task.md",
+    "tests/adapters.test.mjs",
+    "tests/create-project.test.mjs",
+    "tests/framework.test.mjs",
+    "tests/helpers.mjs",
+    "tests/hooks.test.mjs",
+    "tests/manifest.test.mjs",
+    "tests/precommit-integration.test.mjs",
+    "tests/source-audit.test.mjs",
+    "tests/source-download.test.mjs",
+    "tests/spec-gate.test.mjs",
+    "tests/spec-validation.test.mjs",
+    "tests/sync.test.mjs"
+  ],
+  "eligiblePackages": [
+    {
+      "slug": "enforce-sdd-boilerplate",
+      "state": "implementing"
+    }
+  ],
+  "coverage": [
+    {
+      "path": ".claude/settings.json",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": ".codex/README.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": ".cursor/rules/project-starter.mdc",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": ".editorconfig",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": ".gemini/settings.json",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": ".gitattributes",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": ".githooks/pre-commit",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": ".github/copilot-instructions.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": ".github/workflows/sdd.yml",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": ".gitignore",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": ".gitlab-ci.yml",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": ".opencode/README.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": ".unispec/config.json",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "AGENTS.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "CLAUDE.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "GEMINI.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "LICENSE",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "README.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "docs/agents.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "docs/architecture.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "docs/changelog.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "docs/framework/migration.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "docs/installation.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "docs/sdd.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "docs/security.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "docs/source-audit.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "docs/sync.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "docs/troubleshooting.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "docs/usage.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "examples/cross-agent-sync-workflow/README.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "examples/sdd-feature-workflow/README.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "examples/self-review-workflow/README.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "examples/skill-suggestion-workflow/README.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "external/.gitignore",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "hooks/manifest.json",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "hooks/scripts/pre-commit.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "init_task.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "mcp-configs/manifest.json",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "mcp-configs/minimal.json",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "mcp-configs/optional/README.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "memory/README.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "memory/handoff.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "memory/project.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "package.json",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "project_starter.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "reviews/README.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "reviews/enforce-sdd-boilerplate.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "rules/00-constitution.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "rules/10-karpathy.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "rules/20-sdd.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "rules/30-security.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "rules/40-testing.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "rules/50-token-efficiency.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "rules/60-human-approval.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "rules/manifest.json",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/adapters/claude.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/adapters/codex.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/adapters/copilot.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/adapters/cursor.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/adapters/gemini.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/adapters/grok-build.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/adapters/opencode.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/create-project.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/doctor.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/framework-migrate.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/install-hooks.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/lib/adapter.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/lib/fs-safe.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/lib/git.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/lib/manifest.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/lib/path-pattern.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/lib/report.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/lib/spec-core.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/lib/spec-gate-core.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/lib/spec-snapshot.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/lib/spec-validator.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/project-starter.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/review.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/security.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/source-audit.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/source-download.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/spec-approve.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/spec-evidence.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/spec-gate.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/spec-new.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/spec-transition.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/spec-validate.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "scripts/sync.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "sdd_framework.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "skills/implementation/SKILL.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "skills/lifecycle/SKILL.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "skills/manifest.json",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "skills/memory/SKILL.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "skills/planning/SKILL.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "skills/review/SKILL.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "skills/security/SKILL.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "skills/testing/SKILL.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "sources/README.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "sources/docs-manifest.json",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "sources/manifest.json",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "sources/source-lock.json",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "specs/framework/migration-lock.json",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "specs/framework/unispec-v3.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "specs/schemas/change-manifest.schema.json",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "specs/schemas/ledger-event.schema.json",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "specs/schemas/traceability.schema.json",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "specs/templates/change-manifest.template.json",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "specs/templates/design.template.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "specs/templates/manifest.json",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "specs/templates/requirements.template.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "specs/templates/tasks.template.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "specs/templates/traceability.template.json",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "status.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "suggestions/audit-log.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "task.md",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "tests/adapters.test.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "tests/create-project.test.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "tests/framework.test.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "tests/helpers.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "tests/hooks.test.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "tests/manifest.test.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "tests/precommit-integration.test.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "tests/source-audit.test.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "tests/source-download.test.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "tests/spec-gate.test.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "tests/spec-validation.test.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    },
+    {
+      "path": "tests/sync.test.mjs",
+      "packages": [
+        "enforce-sdd-boilerplate"
+      ]
+    }
+  ]
+}

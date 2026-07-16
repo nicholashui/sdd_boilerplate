@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "id": "chg-{{SLUG}}",
+  "slug": "{{SLUG}}",
+  "title": "{{TITLE}}",
+  "summary": "{{SUMMARY}}",
+  "authority_mode": "unispec-authoritative",
+  "rigor": "{{RIGOR}}",
+  "risk": "{{RISK}}",
+  "change_type": "{{CHANGE_TYPE}}",
+  "classification": "{{CLASSIFICATION}}",
+  "owner": "{{OWNER}}",
+  "created_at": "{{CREATED_AT}}"
+}

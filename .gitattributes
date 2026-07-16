@@ -1,0 +1,8 @@
+* text=auto eol=lf
+sdd_framework.md -text
+specs/framework/unispec-v3.md -text
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary

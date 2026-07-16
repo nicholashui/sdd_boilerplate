@@ -1,0 +1,37 @@
+{
+  "name": "project_starter",
+  "version": "1.1.0-merged-bootstrap",
+  "private": true,
+  "type": "module",
+  "description": "Executable starter for audited agent harness sources and enforced specification-driven development.",
+  "scripts": {
+    "bootstrap": "node scripts/project-starter.mjs bootstrap",
+    "create": "node scripts/project-starter.mjs create",
+    "init": "node scripts/project-starter.mjs init",
+    "doctor": "node scripts/doctor.mjs",
+    "sources:download": "node scripts/source-download.mjs",
+    "sources:update": "node scripts/source-download.mjs --update",
+    "sources:check": "node scripts/source-download.mjs --check",
+    "sources:audit": "node scripts/source-audit.mjs",
+    "framework:migrate": "node scripts/framework-migrate.mjs",
+    "framework:check": "node scripts/framework-migrate.mjs --check",
+    "spec:new": "node scripts/spec-new.mjs",
+    "spec:validate": "node scripts/spec-validate.mjs",
+    "spec:gate": "node scripts/spec-gate.mjs",
+    "spec:approve": "node scripts/spec-approve.mjs",
+    "spec:transition": "node scripts/spec-transition.mjs",
+    "spec:evidence": "node scripts/spec-evidence.mjs",
+    "hooks:install": "node scripts/install-hooks.mjs",
+    "precommit": "node scripts/spec-gate.mjs --staged",
+    "sync": "node scripts/sync.mjs",
+    "sync:check": "node scripts/sync.mjs --check",
+    "security": "node scripts/security.mjs",
+    "review": "node scripts/review.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "ci": "npm run framework:check && node scripts/spec-gate.mjs --ci && npm run security && npm run sync:check && npm test",
+    "format": "node scripts/project-starter.mjs format"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,56 @@
+stages:
+  - specification
+  - test
+  - build
+  - deploy
+
+default:
+  image: node:20
+
+specification-gate:
+  stage: specification
+  variables:
+    GIT_DEPTH: '0'
+  script:
+    - npm run framework:check
+    - export SDD_BASE_SHA="${CI_MERGE_REQUEST_DIFF_BASE_SHA:-$CI_COMMIT_BEFORE_SHA}"
+    - export SDD_HEAD_SHA="$CI_COMMIT_SHA"
+    - npm run spec:gate -- --ci
+    - npm run security
+    - npm run sync:check
+
+test:
+  stage: test
+  needs:
+    - specification-gate
+  script:
+    - npm test
+
+build:
+  stage: build
+  needs:
+    - test
+  script:
+    - npm run build --if-present
+
+deployment-gate:
+  stage: deploy
+  needs:
+    - build
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+  script:
+    - export SDD_BASE_SHA="$CI_COMMIT_BEFORE_SHA"
+    - export SDD_HEAD_SHA="$CI_COMMIT_SHA"
+    - npm run spec:gate -- --deployment
+
+deploy:
+  stage: deploy
+  needs:
+    - deployment-gate
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $ENABLE_SDD_DEPLOYMENT == "true"'
+  environment:
+    name: production
+  script:
+    - npm run deploy --if-present

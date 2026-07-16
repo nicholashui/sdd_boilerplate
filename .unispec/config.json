@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "framework": {
+    "id": "unispec",
+    "version": "3.0",
+    "source": "sdd_framework.md",
+    "migrated_target": "specs/framework/unispec-v3.md",
+    "migration_lock": "specs/framework/migration-lock.json"
+  },
+  "specification_root": "specs/changes",
+  "authority_mode": "unispec-authoritative",
+  "default_rigor": "R2",
+  "default_risk": "medium",
+  "enforcement": "mandatory",
+  "governed_paths": [
+    "*.md",
+    ".gitignore",
+    ".editorconfig",
+    ".gitattributes",
+    "LICENSE",
+    ".unispec/config.json",
+    "package.json",
+    "sources/**",
+    "external/.gitignore",
+    "scripts/**",
+    "src/**",
+    "app/**",
+    "packages/**",
+    "services/**",
+    "web/**",
+    "api/**",
+    "cli/**",
+    "config/**",
+    "tests/**",
+    "rules/**",
+    "skills/**",
+    "hooks/**",
+    ".githooks/**",
+    "mcp-configs/**",
+    "specs/schemas/**",
+    "specs/templates/**",
+    "specs/framework/**",
+    "docs/**",
+    "examples/**",
+    "memory/**",
+    "reviews/**",
+    "suggestions/**",
+    ".github/**",
+    ".gitlab-ci.yml",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "GEMINI.md",
+    ".github/copilot-instructions.md",
+    ".cursor/**",
+    ".claude/settings.json",
+    ".gemini/**",
+    ".codex/**",
+    ".opencode/**"
+  ],
+  "excluded_paths": [
+    "external/sources/**",
+    "external/docs/**",
+    "specs/changes/**",
+    "node_modules/**",
+    "coverage/**",
+    ".unispec/cache/**",
+    ".unispec/tmp/**"
+  ],
+  "precommit_states": [
+    "approved",
+    "implementing",
+    "evidence_pending",
+    "verified"
+  ],
+  "ci_states": [
+    "evidence_pending",
+    "verified"
+  ],
+  "deployment_states": [
+    "verified",
+    "released"
+  ]
+}

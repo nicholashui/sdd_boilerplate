@@ -1,0 +1,100 @@
+name: SDD Enforcement
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sdd-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  specification-gate:
+    name: Specification gate
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Verify framework migration
+        run: npm run framework:check
+
+      - name: Validate changed implementation against specifications
+        env:
+          SDD_BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          SDD_HEAD_SHA: ${{ github.sha }}
+        run: npm run spec:gate -- --ci
+
+      - name: Run static security checks
+        run: npm run security
+
+      - name: Verify generated agent configuration
+        run: npm run sync:check
+
+  test:
+    name: Deterministic tests
+    needs: specification-gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm test
+
+  build:
+    name: Build
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Run project build when defined
+        run: npm run build --if-present
+
+  deployment-gate:
+    name: Deployment specification gate
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Require verified specification and deployment approval
+        env:
+          SDD_BASE_SHA: ${{ github.event.before }}
+          SDD_HEAD_SHA: ${{ github.sha }}
+        run: npm run spec:gate -- --deployment
+
+  deploy:
+    name: Deploy when enabled
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && vars.ENABLE_SDD_DEPLOYMENT == 'true'
+    needs: deployment-gate
+    environment: production
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Run downstream deployment command when defined
+        run: npm run deploy --if-present

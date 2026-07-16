@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "default": "minimal.json",
+  "configs": [
+    {
+      "id": "minimal",
+      "path": "minimal.json",
+      "enabled_servers": 0,
+      "network_access": false,
+      "broad_filesystem_access": false
+    }
+  ],
+  "optional_servers_require_human_approval": true
+}

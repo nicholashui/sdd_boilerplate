@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "framework": "UniSpec",
+  "framework_version": "3.0",
+  "authority_mode": "native-authoritative",
+  "authoritative_source": "sdd_framework.md",
+  "migrated_target": "specs/framework/unispec-v3.md",
+  "source_digest": "sha256:c1c8fbee790c97f814b64ff8d74fdb9c4553c14e549ef69a387624ae3117ca50",
+  "target_digest": "sha256:c1c8fbee790c97f814b64ff8d74fdb9c4553c14e549ef69a387624ae3117ca50",
+  "migration_tool": "scripts/framework-migrate.mjs",
+  "content_preservation": "byte-for-byte"
+}

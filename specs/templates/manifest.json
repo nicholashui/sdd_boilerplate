@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "templates": [
+    "change-manifest.template.json",
+    "requirements.template.md",
+    "design.template.md",
+    "tasks.template.md",
+    "traceability.template.json"
+  ],
+  "generated_files": [
+    "manifest.json",
+    "requirements.md",
+    "design.md",
+    "tasks.md",
+    "traceability.json",
+    "decisions.jsonl",
+    "evidence.jsonl"
+  ]
+}

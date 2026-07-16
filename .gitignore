@@ -1,0 +1,8 @@
+.copilot-specs-cache/
+node_modules/
+coverage/
+*.log
+.unispec/cache/
+.unispec/tmp/
+external/sources/
+external/docs/

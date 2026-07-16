@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "generated_from": [
+    "project_starter.md",
+    "sdd_framework.md"
+  ],
+  "enforcement": "mandatory",
+  "rules": [
+    "00-constitution.md",
+    "10-karpathy.md",
+    "20-sdd.md",
+    "30-security.md",
+    "40-testing.md",
+    "50-token-efficiency.md",
+    "60-human-approval.md"
+  ]
+}

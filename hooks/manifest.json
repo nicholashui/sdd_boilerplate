@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "hooks": [
+    {
+      "id": "sdd-pre-commit",
+      "event": "pre-commit",
+      "entrypoint": ".githooks/pre-commit",
+      "implementation": "hooks/scripts/pre-commit.mjs",
+      "blocking": true,
+      "checks": [
+        "framework representation drift",
+        "staged specification validity",
+        "staged governed-path trace coverage",
+        "pre-commit lifecycle state policy"
+      ]
+    }
+  ]
+}

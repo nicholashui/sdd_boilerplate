@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "change_id": "chg-{{SLUG}}",
+  "requirements": [
+    {
+      "id": "{{REQUIREMENT_ID}}",
+      "test_paths": ["{{TEST_PATH}}"],
+      "required_evidence": ["test-run"]
+    }
+  ],
+  "designs": [
+    {
+      "id": "{{DESIGN_ID}}",
+      "requirement_ids": ["{{REQUIREMENT_ID}}"]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "{{TASK_ID}}",
+      "design_ids": ["{{DESIGN_ID}}"],
+      "requirement_ids": ["{{REQUIREMENT_ID}}"],
+      "code_paths": ["{{CODE_PATH}}"],
+      "test_paths": ["{{TEST_PATH}}"]
+    }
+  ]
+}
